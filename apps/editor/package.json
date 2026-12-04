@@ -18,7 +18,7 @@
     "@dbml/parse": "12.1.0",
     "@relvista/core": "workspace:*",
     "@relvista/renderer": "workspace:*",
-    "elkjs": "0.12.1",
+    "elkjs": "0.12.2",
     "monaco-editor": "0.57.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
