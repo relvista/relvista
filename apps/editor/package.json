@@ -24,7 +24,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.1",
     "@testing-library/react": "^16",
     "@types/node": "^24",
@@ -34,7 +34,7 @@
     "jsdom": "^31",
     "pdfjs-dist": "^6.5.438",
     "typescript": "~6.0.3",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "vitest": "^5.1.1"
   }
 }
