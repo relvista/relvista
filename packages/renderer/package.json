@@ -72,7 +72,7 @@
     "@relvista/core": "workspace:*",
     "@xyflow/react": "13.0.2",
     "jspdf": "4.2.1",
-    "svg2pdf.js": "2.9.0"
+    "svg2pdf.js": "2.10.0"
   },
   "devDependencies": {
     "@testing-library/react": "^16",
