@@ -61,7 +61,7 @@ jobs:
       # yet, 'none' otherwise.
       - name: Select Changesets mode
         id: select-mode
-        uses: changesets/action/select-mode@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
+        uses: changesets/action/select-mode@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
 
       # Trusted publishing needs the package to exist on npm (configured per package on
       # npmjs.com). Before the first manual publish only an NPM_TOKEN secret can publish.
@@ -109,7 +109,7 @@ jobs:
 
       # `changeset version`, then Prettier on the generated CHANGELOG.md and package.json files.
       - name: Version packages
-        uses: changesets/action/version@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
+        uses: changesets/action/version@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
           script: pnpm version-packages
           commit-message: 'chore(release): version packages'
@@ -163,7 +163,7 @@ jobs:
       # `changeset publish`: `pnpm publish` of every version not on npm yet, in dependency order,
       # with provenance (publishConfig.provenance); then git tags and GitHub releases.
       - name: Publish packages
-        uses: changesets/action/publish@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
+        uses: changesets/action/publish@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
           NPM_CONFIG_PROVENANCE: 'true'
